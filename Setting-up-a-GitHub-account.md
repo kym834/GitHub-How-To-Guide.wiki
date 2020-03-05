@@ -10,7 +10,7 @@ Signing up is simple and easy. First, go to [GitHub.com](https://github.com/) th
 
 Once you have signed up you will need to verify you email address. You should receive an email from GitHub with a link to do this. Click the link and you're done!
 
-#Welcome to the Community
+# Welcome to the Community!
 
 Now that you have your GitHub account set up, you can start making your own repositories, contributing to public issues and building wikis. 
 
