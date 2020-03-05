@@ -2,7 +2,7 @@ As GitHub is open source you can view everything in a public repository without 
 
 # Signing Up
 
-Signing up is simple and easy. First, go to [GitHub.com](https://github.com/), click the sign up button and follow the instructions. A run through of the process can be view [here](https://www.youtube.com/watch?v=m4w2358wrUU). 
+Signing up is simple and easy. First, go to [GitHub.com](https://github.com/), then click the sign up button and follow the instructions. A run through of the process can be view [here](https://www.youtube.com/watch?v=m4w2358wrUU). 
 
 # Verifying your Email
 
