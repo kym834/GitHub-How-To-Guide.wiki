@@ -1,6 +1,6 @@
 As GitHub is open source you can view everything in a public repository without an account. To edit and add information however, you will need to set up an account. 
 
-Be sure to check with your teacher before you sign up for a GitHub account. They may already have an account for you to use.
+Be sure to check with your teacher before you sign up for a GitHub account. They may already have an account set up for you to use.
 
 # Signing Up
 
