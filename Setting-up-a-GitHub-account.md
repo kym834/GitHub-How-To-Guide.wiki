@@ -8,5 +8,5 @@ Signing up is simple and easy. First, go to [GitHub.com](https://github.com/) th
 
 # Verifying your Email
 
-Once you have signed up you will need to verify you email address. You should receive an email from GitHub with a link to do this. Click the link and you are done!
+Once you have signed up you will need to verify you email address. You should receive an email from GitHub with a link to do this. Click the link and you're done!
 
