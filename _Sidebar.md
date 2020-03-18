@@ -1,5 +1,5 @@
 # Getting Started
-link to setting up an account page
+[Setting up a GitHub account](https://github.com/kym834/GitHub-How-To-Guide/wiki/Setting-up-a-GitHub-account)
 
 link to issues
 
