@@ -1,5 +1,5 @@
 # Getting Started
-link to What is GitHub?
+[GitHub: What is it and why are we using it?](https://github.com/kym834/GitHub-How-To-Guide/wiki/GitHub:-What-is-it-and-why-are-we-using-it%3F)
 
 [Setting up a GitHub account](https://github.com/kym834/GitHub-How-To-Guide/wiki/Setting-up-a-GitHub-account)
 
